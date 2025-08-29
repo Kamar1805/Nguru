@@ -28,12 +28,13 @@ export const boardMembers = [
     organization: "Finance and Strategy",
     image: null
   },
-  {
+ /* {
     name: "Hon. Ali Mustapha Goniri",
     position: "Non-Executive Director",
     organization: "Nigerian Food Corporation",
     image: "https://horizons-cdn.hostinger.com/1acaa110-c26d-401c-a9d7-7ba76c0fc412/fb9d602d139fb10a422220b45cb961a5.jpg"
   },
+  */
   {
     name: "Dr. Aliyu Chikaji",
     position: "Non-Executive Director",
@@ -53,23 +54,25 @@ export const boardMembers = [
     image: "https://horizons-cdn.hostinger.com/1acaa110-c26d-401c-a9d7-7ba76c0fc412/df0af63b270d52cc07d3085e13ca3b04.png"
   },
   {
-    name: "Abdullahi Hassan Gana",
+    name: "Hamza Saidu",
     position: "Non-Executive Director",
     organization: "Nigerian Food Corporation",
-    image: "https://horizons-cdn.hostinger.com/1acaa110-c26d-401c-a9d7-7ba76c0fc412/d69b8425c330785b8918c0b144508102.png"
-  },
-  {
+    image: null
+  }
+  /*{
     name: "Mohammed Abatcha Geidam",
     position: "Non-Executive Director",
     organization: "Nigerian Food Corporation",
     image: "https://horizons-cdn.hostinger.com/1acaa110-c26d-401c-a9d7-7ba76c0fc412/550e56d15a260e2aa2b196fe6f4f9e85.png"
-  },
-  {
+  }
+  */
+  /*{
     name: "Hon. Kaigama Umar Yunusari",
     position: "Non-Executive Director",
     organization: "Nigerian Food Corporation",
     image: "https://horizons-cdn.hostinger.com/1acaa110-c26d-401c-a9d7-7ba76c0fc412/a322049364c639bb6f7b1d42549cc6f1.jpg"
   }
+    */
 ];
 
 export const managementTeam = [
